@@ -1,18 +1,18 @@
 # 🗳️ Online Voting System
 By Deepthi | Anantapur
 
-Python + Flask tho chesina Voting Website.
+A simple and secure Online Voting Website built using Python and Flask.
 
 ## ✨ Features
 - 🚲 TDP - Cycle, 🪭 YSRCP - Fan, 🥛 Janasena - Glass, 🪷 BJP - Lotus
-- Double Voting Stop - Session tho okkadu okkasare vote
-- Live Results - Vote vesina ventane result kanipistundi
-- Beautiful Design
+- Prevents Double Voting using Flask Session - One user can vote only once
+- Live Results - Results update instantly after voting
+- Clean and Beautiful UI
 
 ## 🚀 How to Run
-1. `pip install flask`
-2. `python app.py`
-3. Browser lo `http://127.0.0.1:5000` open chey
+1. Install Flask: `pip install flask`
+2. Run the app: `python app.py`
+3. Open in Browser: `http://127.0.0.1:5000`
 
-## 🛠️ Technologies
+## 🛠️ Technologies Used
 Python, Flask, HTML, CSS
